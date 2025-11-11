@@ -2,7 +2,7 @@ import { Phone, Mail } from "lucide-react"
 
 export function Footer() {
   return (
-    <footer className="bg-[#26272B] text-[#F3F7FA] py-12 px-4">
+    <footer className="bg-[#26272B] text-[#F3F7FA] py-12 px-4 sm:px-6">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
