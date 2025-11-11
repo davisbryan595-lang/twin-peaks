@@ -256,3 +256,49 @@
 .dark .molten-glass::before {
   opacity: 0.5;
 }
+
+/* Animated icon utilities */
+.icon-animate {
+  display: inline-block;
+  vertical-align: middle;
+  transition: transform 200ms ease, opacity 200ms ease;
+}
+.icon-animate:hover {
+  transform: translateY(-4px) scale(1.05) rotate(-4deg);
+}
+.icon-pulse {
+  animation: glow-pulse 2.5s ease-in-out infinite;
+}
+
+/* Social icon circle */
+.social-icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(59,164,229,1), rgba(27,73,101,0.85));
+  box-shadow: 0 4px 14px rgba(59,164,229,0.28);
+  margin-right: 8px;
+  position: relative;
+  transform-origin: center;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.social-icon::after {
+  content: "f";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: white;
+  font-size: 12px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.social-icon:hover {
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 8px 30px rgba(59,164,229,0.35);
+}
+.social-icon.icon-pulse {
+  animation: glow-pulse 2.5s ease-in-out infinite;
+}
