@@ -50,7 +50,7 @@ export function GallerySection() {
   const filteredImages = filter === "all" ? galleryImages : galleryImages.filter((img) => img.category === filter)
 
   return (
-    <section id="gallery" className="py-20 px-4 bg-[#F3F7FA] dark:bg-[#26272B]">
+    <section id="gallery" className="py-16 sm:py-20 px-4 sm:px-6 bg-[#F3F7FA] dark:bg-[#26272B]">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-4xl sm:text-5xl font-bold text-center mb-4 text-[#26272B] dark:text-white">Our Work in Action</h2>
         <p className="text-center text-[#6B7280] dark:text-[#B0B0B0] mb-12 max-w-2xl mx-auto">
