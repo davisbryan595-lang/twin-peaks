@@ -44,7 +44,7 @@ export function ContactSection() {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           {/* Contact info */}
-          <div className="space-y-8">
+          <div className="molten-glass space-y-8 p-6 sm:p-8 rounded-2xl ring-1 ring-[#E0E7FF]/50 dark:ring-white/10">
             <div className="flex gap-4">
               <div className="flex-shrink-0">
                 <Phone className="w-6 h-6 text-[#3BA4E5]" />
@@ -94,7 +94,7 @@ export function ContactSection() {
           </div>
 
           {/* Contact form */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-2 molten-glass p-6 sm:p-8 rounded-2xl ring-1 ring-[#E0E7FF]/50 dark:ring-white/10">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <input
@@ -103,7 +103,7 @@ export function ContactSection() {
                   placeholder="Your Name"
                   value={formData.name}
                   onChange={handleChange}
-                  className="px-4 py-3 bg-white dark:bg-[#2D2D2D] border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] placeholder-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
+                  className="px-4 py-3 bg-white/70 dark:bg-[#26272B]/60 backdrop-blur-sm border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] placeholder-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
                   required
                 />
                 <input
@@ -112,7 +112,7 @@ export function ContactSection() {
                   placeholder="Your Email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="px-4 py-3 bg-white dark:bg-[#2D2D2D] border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] placeholder-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
+                  className="px-4 py-3 bg-white/70 dark:bg-[#26272B]/60 backdrop-blur-sm border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] placeholder-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
                   required
                 />
               </div>
@@ -124,13 +124,13 @@ export function ContactSection() {
                   placeholder="Your Phone"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="px-4 py-3 bg-white dark:bg-[#2D2D2D] border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] placeholder-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
+                  className="px-4 py-3 bg-white/70 dark:bg-[#26272B]/60 backdrop-blur-sm border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] placeholder-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
                 />
                 <select
                   name="projectType"
                   value={formData.projectType}
                   onChange={handleChange}
-                  className="px-4 py-3 bg-white dark:bg-[#2D2D2D] border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
+                  className="px-4 py-3 bg-white/70 dark:bg-[#26272B]/60 backdrop-blur-sm border border-[#E0E7FF] dark:border-[#3D3D3D] rounded-lg text-[#26272B] dark:text-[#F3F7FA] focus:outline-none focus:ring-2 focus:ring-[#3BA4E5]"
                 >
                   <option value="lighting">Lighting Project</option>
                   <option value="construction">Construction Work</option>
