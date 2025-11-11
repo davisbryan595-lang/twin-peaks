@@ -1,3 +1,5 @@
+import { Phone, Mail } from "lucide-react"
+
 export function Footer() {
   return (
     <footer className="bg-[#26272B] text-[#F3F7FA] py-12 px-4">
