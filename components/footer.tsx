@@ -36,13 +36,13 @@ export function Footer() {
             <h4 className="font-semibold mb-4">Contact</h4>
             <ul className="space-y-2 text-sm text-[#B0B0B0]">
               <li>
-                <a href="tel:612-704-5844" className="hover:text-[#3BA4E5]">
-                  612-704-5844
+                <a href="tel:612-704-5844" className="hover:text-[#3BA4E5] inline-flex items-center gap-2">
+                  <Phone className="w-4 h-4 text-[#3BA4E5] icon-animate" />612-704-5844
                 </a>
               </li>
               <li>
-                <a href="mailto:office@twinpeaksconstructions.com" className="hover:text-[#3BA4E5]">
-                  Email Us
+                <a href="mailto:office@twinpeaksconstructions.com" className="hover:text-[#3BA4E5] inline-flex items-center gap-2">
+                  <Mail className="w-4 h-4 text-[#3BA4E5] icon-animate" />Email Us
                 </a>
               </li>
               <li>Mon - Fri: 7AM - 6PM</li>
