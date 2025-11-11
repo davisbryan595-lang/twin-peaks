@@ -1,6 +1,6 @@
 export function AboutSection() {
   return (
-    <section id="about" className="py-20 px-4 bg-[#F3F7FA] dark:bg-[#26272B]">
+    <section id="about" className="py-16 sm:py-20 px-4 sm:px-6 bg-[#F3F7FA] dark:bg-[#26272B]">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-4xl sm:text-5xl font-bold text-center mb-16 text-[#26272B] dark:text-white">About Twin Peaks</h2>
 
