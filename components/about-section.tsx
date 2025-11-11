@@ -18,21 +18,21 @@ export function AboutSection() {
           </div>
 
           <div className="grid grid-cols-2 gap-6">
-            <div className="bg-[#3BA4E5]/10 rounded-lg p-6 border border-[#3BA4E5]/30">
-              <div className="text-4xl font-bold text-[#3BA4E5] mb-2">Licensed</div>
-              <p className="text-[#6B7280] dark:text-[#B0B0B0]">& Fully Insured</p>
+            <div className="bg-[#3BA4E5]/10 rounded-lg p-4 sm:p-6 border border-[#3BA4E5]/30">
+              <div className="text-2xl sm:text-4xl font-bold text-[#3BA4E5] mb-2 leading-tight break-words">Licensed</div>
+              <p className="text-sm sm:text-base text-[#6B7280] dark:text-[#B0B0B0]">& Fully Insured</p>
             </div>
-            <div className="bg-[#3BA4E5]/10 rounded-lg p-6 border border-[#3BA4E5]/30">
-              <div className="text-4xl font-bold text-[#3BA4E5] mb-2">Permit</div>
-              <p className="text-[#6B7280] dark:text-[#B0B0B0]">Experts</p>
+            <div className="bg-[#3BA4E5]/10 rounded-lg p-4 sm:p-6 border border-[#3BA4E5]/30">
+              <div className="text-2xl sm:text-4xl font-bold text-[#3BA4E5] mb-2 leading-tight break-words">Permit</div>
+              <p className="text-sm sm:text-base text-[#6B7280] dark:text-[#B0B0B0]">Experts</p>
             </div>
-            <div className="bg-[#3BA4E5]/10 rounded-lg p-6 border border-[#3BA4E5]/30">
-              <div className="text-4xl font-bold text-[#3BA4E5] mb-2">All-Season</div>
-              <p className="text-[#6B7280] dark:text-[#B0B0B0]">Certified</p>
+            <div className="bg-[#3BA4E5]/10 rounded-lg p-4 sm:p-6 border border-[#3BA4E5]/30">
+              <div className="text-2xl sm:text-4xl font-bold text-[#3BA4E5] mb-2 leading-tight break-words">All-Season</div>
+              <p className="text-sm sm:text-base text-[#6B7280] dark:text-[#B0B0B0]">Certified</p>
             </div>
-            <div className="bg-[#3BA4E5]/10 rounded-lg p-6 border border-[#3BA4E5]/30">
-              <div className="text-4xl font-bold text-[#3BA4E5] mb-2">Minnesota</div>
-              <p className="text-[#6B7280] dark:text-[#B0B0B0]">Wide Service</p>
+            <div className="bg-[#3BA4E5]/10 rounded-lg p-4 sm:p-6 border border-[#3BA4E5]/30">
+              <div className="text-2xl sm:text-4xl font-bold text-[#3BA4E5] mb-2 leading-tight break-words">Minnesota</div>
+              <p className="text-sm sm:text-base text-[#6B7280] dark:text-[#B0B0B0]">Wide Service</p>
             </div>
           </div>
         </div>
