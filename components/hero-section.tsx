@@ -37,7 +37,7 @@ export function HeroSection() {
       <div className={`absolute inset-0 ${isDark ? "bg-black/60" : "bg-black/40"}`} />
 
       {/* Content */}
-      <div className="relative h-full flex flex-col items-center justify-center px-4 text-center">
+      <div className="relative h-full flex flex-col items-center justify-center px-4 sm:px-6 text-center">
         <div className="animate-fade-in-up space-y-6">
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-white drop-shadow-lg">
             <span className="text-[#3BA4E5]">TWIN PEAKS</span>
