@@ -302,3 +302,10 @@
 .social-icon.icon-pulse {
   animation: glow-pulse 2.5s ease-in-out infinite;
 }
+
+/* Smooth in-page scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* account for fixed navbar height (h-20) */
+  -webkit-overflow-scrolling: touch;
+}
