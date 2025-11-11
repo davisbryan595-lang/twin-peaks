@@ -47,7 +47,7 @@ export function ContactSection() {
           <div className="molten-glass space-y-8 p-6 sm:p-8 rounded-2xl ring-1 ring-[#E0E7FF]/50 dark:ring-white/10">
             <div className="flex gap-4">
               <div className="flex-shrink-0">
-                <Phone className="w-6 h-6 text-[#3BA4E5]" />
+                <Phone className="w-6 h-6 text-[#3BA4E5] icon-animate icon-pulse" />
               </div>
               <div>
                 <h3 className="font-semibold text-[#26272B] dark:text-[#F3F7FA]">Phone</h3>
@@ -59,7 +59,7 @@ export function ContactSection() {
 
             <div className="flex gap-4">
               <div className="flex-shrink-0">
-                <Mail className="w-6 h-6 text-[#3BA4E5]" />
+                <Mail className="w-6 h-6 text-[#3BA4E5] icon-animate icon-pulse" />
               </div>
               <div>
                 <h3 className="font-semibold text-[#26272B] dark:text-[#F3F7FA]">Email</h3>
@@ -71,7 +71,7 @@ export function ContactSection() {
 
             <div className="flex gap-4">
               <div className="flex-shrink-0">
-                <MapPin className="w-6 h-6 text-[#3BA4E5]" />
+                <MapPin className="w-6 h-6 text-[#3BA4E5] icon-animate icon-pulse" />
               </div>
               <div>
                 <h3 className="font-semibold text-[#26272B] dark:text-[#F3F7FA]">Hours</h3>
@@ -86,9 +86,10 @@ export function ContactSection() {
                 href="https://www.facebook.com/profile.php?id=61581762690908"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block px-4 py-2 bg-[#3BA4E5] text-white rounded-lg hover:shadow-lg transition-all"
+                className="inline-flex items-center px-4 py-2 bg-[#3BA4E5] text-white rounded-lg hover:shadow-lg transition-all"
               >
-                Facebook
+                <span className="social-icon icon-pulse" aria-hidden />
+                <span>Facebook</span>
               </a>
             </div>
           </div>
