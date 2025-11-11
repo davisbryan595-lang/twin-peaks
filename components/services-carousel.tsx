@@ -75,7 +75,7 @@ export function ServicesCarousel() {
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 h-full">
                   {/* Image */}
-                  <div className="relative hidden md:block">
+                  <div className="relative h-48 md:h-full">
                     <Image
                       src={service.image || "/placeholder.svg"}
                       alt={service.title}
