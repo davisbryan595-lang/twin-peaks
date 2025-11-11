@@ -37,7 +37,7 @@ function Counter({ target, suffix }: { target: number; suffix: string }) {
 
 export function TrustBanner() {
   return (
-    <section className="bg-[#26272B] py-12 sm:py-20 px-4">
+    <section className="bg-[#F3F7FA] dark:bg-[#26272B] py-12 sm:py-20 px-4">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
           {stats.map((stat, index) => (
@@ -48,7 +48,7 @@ export function TrustBanner() {
               <div className="text-3xl sm:text-4xl font-bold text-[#3BA4E5] mb-2">
                 <Counter target={stat.value} suffix={stat.suffix} />
               </div>
-              <p className="text-sm sm:text-base text-[#F3F7FA]">{stat.label}</p>
+              <p className="text-sm sm:text-base text-[#26272B] dark:text-[#F3F7FA]">{stat.label}</p>
             </div>
           ))}
         </div>

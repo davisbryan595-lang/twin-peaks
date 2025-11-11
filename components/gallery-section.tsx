@@ -50,10 +50,10 @@ export function GallerySection() {
   const filteredImages = filter === "all" ? galleryImages : galleryImages.filter((img) => img.category === filter)
 
   return (
-    <section id="gallery" className="py-20 px-4 bg-[#26272B]">
+    <section id="gallery" className="py-20 px-4 bg-[#F3F7FA] dark:bg-[#26272B]">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl sm:text-5xl font-bold text-center mb-4 text-white">Our Work in Action</h2>
-        <p className="text-center text-[#B0B0B0] mb-12 max-w-2xl mx-auto">
+        <h2 className="text-4xl sm:text-5xl font-bold text-center mb-4 text-[#26272B] dark:text-white">Our Work in Action</h2>
+        <p className="text-center text-[#6B7280] dark:text-[#B0B0B0] mb-12 max-w-2xl mx-auto">
           Showcase of our recent installations and construction projects
         </p>
 
@@ -66,7 +66,7 @@ export function GallerySection() {
               className={`px-6 py-2 rounded-full font-semibold transition-all ${
                 filter === cat
                   ? "bg-[#3BA4E5] text-white shadow-lg"
-                  : "bg-[#2D2D2D] text-[#B0B0B0] hover:bg-[#3BA4E5]/20"
+                  : "bg-white text-[#6B7280] border border-[#E0E7FF] hover:bg-[#3BA4E5]/10 dark:bg-[#2D2D2D] dark:text-[#B0B0B0] dark:border-[#2D2D2D] dark:hover:bg-[#3BA4E5]/20"
               }`}
             >
               {cat.charAt(0).toUpperCase() + cat.slice(1)}
@@ -79,7 +79,7 @@ export function GallerySection() {
           {filteredImages.map((image, index) => (
             <div
               key={image.id}
-              className="group cursor-pointer relative overflow-hidden rounded-lg bg-[#1E1E1E] hover:shadow-2xl transition-all duration-300 hover:scale-105 animate-fade-in-up"
+              className="group cursor-pointer relative overflow-hidden rounded-lg bg-white border border-[#E0E7FF] dark:bg-[#1E1E1E] dark:border-transparent hover:shadow-2xl transition-all duration-300 hover:scale-105 animate-fade-in-up"
               style={{ animationDelay: `${index * 0.1}s` }}
               onClick={() => setSelectedImage(image)}
             >

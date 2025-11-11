@@ -51,9 +51,11 @@ export function Navbar() {
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
           ? isDark
-            ? "bg-[#26272B]/90 backdrop-blur-md shadow-lg"
-            : "bg-[#F3F7FA]/90 backdrop-blur-md shadow-lg"
-          : "bg-transparent"
+            ? "bg-[#26272B]/80 backdrop-blur-xl shadow-lg border-b border-white/5"
+            : "bg-[#F3F7FA]/80 backdrop-blur-xl shadow-lg border-b border-[#E0E7FF]/80"
+          : isDark
+            ? "bg-[#26272B]/60 backdrop-blur-xl border-b border-white/5"
+            : "bg-[#F3F7FA]/70 backdrop-blur-xl border-b border-[#E0E7FF]/70"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

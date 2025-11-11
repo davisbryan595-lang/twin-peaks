@@ -214,3 +214,98 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
+/* Molten glass surface */
+.molten-glass {
+  position: relative;
+  background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.65),
+      rgba(255, 255, 255, 0.3)
+    );
+  backdrop-filter: blur(16px) saturate(120%);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
+  border: 1px solid rgba(224, 231, 255, 0.6);
+  box-shadow:
+    0 8px 30px rgba(27, 73, 101, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.dark .molten-glass {
+  background: linear-gradient(
+      135deg,
+      rgba(38, 39, 43, 0.6),
+      rgba(38, 39, 43, 0.35)
+    );
+  border-color: rgba(59, 164, 229, 0.25);
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.molten-glass::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background:
+    radial-gradient(120px 80px at 20% 0%, rgba(59, 164, 229, 0.35), transparent 60%),
+    radial-gradient(160px 100px at 80% 100%, rgba(27, 73, 101, 0.25), transparent 60%);
+  filter: blur(20px);
+  opacity: 0.6;
+  pointer-events: none;
+}
+.dark .molten-glass::before {
+  opacity: 0.5;
+}
+
+/* Animated icon utilities */
+.icon-animate {
+  display: inline-block;
+  vertical-align: middle;
+  transition: transform 200ms ease, opacity 200ms ease;
+}
+.icon-animate:hover {
+  transform: translateY(-4px) scale(1.05) rotate(-4deg);
+}
+.icon-pulse {
+  animation: glow-pulse 2.5s ease-in-out infinite;
+}
+
+/* Social icon circle */
+.social-icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(59,164,229,1), rgba(27,73,101,0.85));
+  box-shadow: 0 4px 14px rgba(59,164,229,0.28);
+  margin-right: 8px;
+  position: relative;
+  transform-origin: center;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.social-icon::after {
+  content: "f";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: white;
+  font-size: 12px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.social-icon:hover {
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 8px 30px rgba(59,164,229,0.35);
+}
+.social-icon.icon-pulse {
+  animation: glow-pulse 2.5s ease-in-out infinite;
+}
+
+/* Smooth in-page scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* account for fixed navbar height (h-20) */
+  -webkit-overflow-scrolling: touch;
+}
